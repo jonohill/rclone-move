@@ -1,4 +1,4 @@
-FROM rclone/rclone:1.76.0
+FROM rclone/rclone:1.76.1
 
 RUN apk add --no-cache --update \
         py3-requests \
